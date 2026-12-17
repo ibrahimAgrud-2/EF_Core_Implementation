@@ -14,4 +14,4 @@ The goal is to understand the fundamentals of EF Core and how to work with datab
 - Database migrations
 
 ## Purpose
-
+This repository is part of my ongoing software development learning journey. It serves as a place to practice, experiment, and reinforce what I learn about EF Core.
