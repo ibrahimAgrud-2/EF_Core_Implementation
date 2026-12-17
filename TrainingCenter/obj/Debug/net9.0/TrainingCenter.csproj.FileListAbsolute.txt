@@ -152,3 +152,4 @@ C:\Users\ibrah\source\repos\TrainingCenter\TrainingCenter\bin\Debug\net9.0\runti
 C:\Users\ibrah\source\repos\TrainingCenter\TrainingCenter\obj\Debug\net9.0\TrainingCenter.csproj.AssemblyReference.cache
 C:\Users\ibrah\source\repos\TrainingCenter\TrainingCenter\obj\Debug\net9.0\Training.34BDE87A.Up2Date
 C:\Users\ibrah\source\repos\TrainingCenter\TrainingCenter\bin\Debug\net9.0\appsettings.json
+C:\Users\ibrah\source\repos\TrainingCenter\TrainingCenter\obj\Debug\net9.0\TrainingCenter.sourcelink.json

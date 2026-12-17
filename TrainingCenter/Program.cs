@@ -37,12 +37,25 @@ var options = new DbContextOptionsBuilder<EFTestAppDBContext>()
     .Options;
 
 
-//DBContext'te optionları verme?? 
+//DBContext't için option ayarladık. Bunu bir DBContext objesi oluşturup kullanıyoruz
 using var context = new EFTestAppDBContext(options);
 
 
-//sadece test
-Console.WriteLine("--------------------------------");
-Console.WriteLine(context.Database.CanConnect() ? "Bağlandi" : "Bağlanamadi");
-Console.WriteLine("--------------------------------");
 
+void GetStudentNames()
+{
+    //query
+    var studentsFiltered = context.Students.Where(s=>s.Status=="Active");
+
+    //to list
+    var students = studentsFiltered.ToList();
+
+    //iterate
+    foreach (var item in studentsFiltered)
+    {
+        Console.WriteLine(item.StudentId);
+    }
+}
+
+
+GetStudentNames();
