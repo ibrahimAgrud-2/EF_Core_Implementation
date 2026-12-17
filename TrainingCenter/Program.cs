@@ -27,6 +27,8 @@ if (string.IsNullOrEmpty(connectionString))
 
 
 //2
+//burada ise DBContext'in nasıl çalışacağını belirleriz. 
+//Nitekim DBCOntext her bri sql provider'a göre farklı ayarlar ister
 //EF COre'a gerekli şeyleri ver (configure etmek). Yani DBContext'e DB hakkında bilgi ver (hangi DB, hangi tablolar vs). 
 //BU bilgileri DBContext'in  her objesi ayrı ayrı  kullanacak
 //hatta UseSqlServer'de diyerek hangi sqlProvider'ı kullanacağını falanda söyliyoruz
