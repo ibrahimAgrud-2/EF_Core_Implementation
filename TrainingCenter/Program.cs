@@ -55,6 +55,10 @@ void GetStudentNames()
     {
         Console.WriteLine(item.StudentId);
     }
+
+
+    //count students in memory
+    Console.WriteLine("number of students: " +students.Count);
 }
 
 
